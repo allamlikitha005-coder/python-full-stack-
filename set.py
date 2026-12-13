@@ -14,6 +14,7 @@ print(s)
 name="likitha"
 s=set(name)
 print(s)
+
 #from tuple
 t=(10,20,30,40)
 s=set(t)
