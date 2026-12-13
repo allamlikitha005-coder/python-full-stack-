@@ -1,12 +1,15 @@
 s=set()
 print(s)
 print(type(s))
+
 #heterogenous elements
 s={30,"ram",65.4}
 print(s)
+
 #from range
 s=set(range(10))
 print(s)
+
 #from string
 name="likitha"
 s=set(name)
